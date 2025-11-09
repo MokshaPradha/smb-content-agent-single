@@ -1,7 +1,11 @@
-streamlit
-requests
-beautifulsoup4
-python-dotenv
-sentence-transformers
-scikit-learn
-google-genai
+fastapi>=0.95.0
+uvicorn>=0.22.0
+python-dotenv>=1.0.0
+beautifulsoup4>=4.12.0
+requests>=2.28.0
+sentence-transformers>=2.2.2
+scikit-learn>=1.2.0
+streamlit>=1.24.0
+torch>=2.0.0
+# Gemini/GenAI client — package name may vary; try google-genai first
+google-genai>=0.3.0

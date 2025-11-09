@@ -1,0 +1,21 @@
+{
+  "example_response": {
+    "blog_url": "https://example.com/sample-blog-post",
+    "tone": "professional",
+    "outputs": [
+      {
+        "platform": "linkedin",
+        "draft": "Sample LinkedIn post output ...",
+        "validation": { "words": 110, "hashtags": 0, "emojis": 0, "has_cta": true },
+        "used_chunks": [0,1,2,3]
+      },
+      {
+        "platform": "instagram",
+        "draft": "Sample Instagram caption ...",
+        "validation": { "words": 28, "hashtags": 6, "emojis": 2, "has_cta": false },
+        "used_chunks": [4,5,6,7]
+      }
+    ],
+    "processing_time_ms": 1420
+  }
+}

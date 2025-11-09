@@ -1,0 +1,21 @@
+{
+  "name": "MetaMorph AI",
+  "version": "1.0.0",
+  "description": "MetaMorph AI — intelligent content repurposing agent. Ingest a blog and generate optimized posts for LinkedIn, Instagram, Facebook, and YouTube with tone control and previews.",
+  "author": "Devisri Moksha Bhargav",
+  "model_provider": "Google",
+  "model_name": "Gemini 1.5 Pro",
+  "language": "Python",
+  "frameworks": ["FastAPI", "Streamlit"],
+  "entrypoint": "run.sh",
+  "ports": {
+    "backend": 8000,
+    "frontend": 8501
+  },
+  "env": ["GEMINI_API_KEY", "BACKEND_URL"],
+  "examples": {
+    "input": "input.json",
+    "output": "output.json"
+  },
+  "tags": ["content-generation", "NLP", "marketing", "Gemini", "FastAPI", "Streamlit"]
+}

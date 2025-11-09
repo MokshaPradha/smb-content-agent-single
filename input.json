@@ -1,0 +1,7 @@
+{
+  "example_request": {
+    "blog_url": "https://example.com/sample-blog-post",
+    "platforms": ["linkedin", "instagram", "facebook"],
+    "tone": "professional"
+  }
+}
